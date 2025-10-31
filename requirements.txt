@@ -1,0 +1,33 @@
+# Core Libraries
+requests
+pandas
+numpy
+python-dotenv
+
+# Technical Analysis
+pandas-ta
+
+# Discord Notifications
+discord-webhook
+
+# Data Visualization (for notebooks)
+matplotlib
+plotly
+
+# Machine Learning (to be used in later stages)
+scikit-learn
+tensorflow
+stable-baselines3
+optuna
+
+# Database
+SQLAlchemy
+
+# API Wrappers
+oandapyV20
+finnhub-python
+newsapi-python
+eodhd
+
+# Utilities
+pyyaml
